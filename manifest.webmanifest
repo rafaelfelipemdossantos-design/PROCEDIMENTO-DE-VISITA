@@ -1,0 +1,17 @@
+{
+  "name": "Roteiro de Visita",
+  "short_name": "Roteiro Visita",
+  "description": "Roteiro de apresentação da loja para promotores e checklist do coordenador",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0057b8",
+  "theme_color": "#0057b8",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
